@@ -1,5 +1,13 @@
 # seoulmal.com
 
+**Folded 2026-12-12 (RDM-cp-sm-kf-fold).** SeoulMal and its in-app purchases were removed from sale in every
+storefront. The site keeps only what installed copies link to: `/privacy/` and `/support/` (with `css/`,
+`icon-app.png` and the favicons they use). `/` and `404.html` are a noindex page that sends people to
+swiftian.com. The language pages, `js/`, `tools/` and the App Store button were removed; git history has them.
+SeoulMal left the Swiftian bar on every site (swiftian.com `tools/app_menu.py`).
+
+## Before the fold
+
 Static site on GitHub Pages (ThinkSwift/seoulmal.com, branch `main`, root). No build step. DNS on Cloudflare, DNS only —
 never proxied in front of Pages.
 
