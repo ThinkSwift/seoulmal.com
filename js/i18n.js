@@ -1,6 +1,6 @@
 // Web copy in the apps' 19 UI locales — the same file as spriteer.com / pythoneer.io/night.
 // The language comes from ?lang=, the home page's pick, or the browser; anything else falls back to English.
-import { STRINGS } from "./strings.js?v=1";
+import { STRINGS } from "./strings.js?v=2";
 
 const SUPPORTED = Object.keys(STRINGS);
 
