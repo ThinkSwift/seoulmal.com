@@ -1,5 +1,15 @@
 # seoulmal.com
 
+**Folded for good 2026-12-24 (RDM-cp-sm-kf-fold-for-good; folded on 2026-12-12 and back for ten days before that).**
+SeoulMal and its in-app purchases were removed from sale in every storefront. The site keeps only what installed
+copies link to: `/privacy/` and `/support/` (with `css/`, `icon-app.png`, the favicons, and `js/i18n.js` + `js/strings.js`,
+which write the help page in 19 languages). `/` and `404.html` are a noindex page that sends people to swiftian.com.
+The language pages, `js/track.js`, `tools/`, `og.png` and the App Store button were removed; git history has them.
+SeoulMal left the Swiftian bar on every site (swiftian.com `tools/app_menu.py`).
+The server goes off on 2027-01-24: that day the help page's "we answer inside the app" goes too, the e-mail address stays.
+
+## Before the fold
+
 Static site on GitHub Pages (ThinkSwift/seoulmal.com, branch `main`, root). No build step. DNS on Cloudflare, DNS only —
 never proxied in front of Pages.
 
